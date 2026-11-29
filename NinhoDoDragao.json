@@ -6,7 +6,7 @@
 				"json": "NDD",
 				"abbreviation": "NDD",
 				"full": "Ninho do Dragão",
-				"version": "10.0",
+				"version": "11.0",
 				"authors": [
 					"Staff do Ninho do Dragão"
 				],
@@ -23,7 +23,7 @@
 			]
 		},
 		"dateAdded": 1754720728,
-		"dateLastModified": 1795366067,
+		"dateLastModified": 1795992093,
 		"edition": "classic",
 		"optionalFeatureTypes": {
 			"NDD:UMP": "Undead Masterpiece Parts"
@@ -4652,6 +4652,518 @@
 							"name": "Undertaker",
 							"shortName": "Undertaker",
 							"source": "NDD"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Valar's Kaleidoscopic Weapon",
+			"source": "NDD",
+			"level": 2,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "A shattered prism"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You touch a weapon and imbue it with prismatic energy, which lasts for the duration or until you cast this spell again.",
+				"The next two times this weapon hits with an attack roll, it deals an extra {@damage 2d4} damage. On each hit, the wielder chooses the damage type of each die from acid, cold, fire, force, lightning, necrotic, radiant, poison, psychic, and thunder. The dice can deal the same damage type or different damage types.",
+				"The wielder then learns one of the following things about the target that you don't already know.",
+				{
+					"type": "list",
+					"items": [
+						"One condition immunity of the target.",
+						"Whether the target is under the effect of a spell.",
+						"Whether the target is concentrating on a spell.",
+						"The highest spell slot the target has."
+					]
+				},
+				"After the two hits, the spell ends."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 3rd level or higher, the weapon can hit two additional times before the spell ends for each slot level above 2nd. The extra damage on each hit increases by {@damage 1d4} for every two slot levels above 2nd."
+					]
+				}
+			],
+			"damageInflict": [
+				"acid",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"radiant",
+				"poison",
+				"psychic",
+				"thunder"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			},
+			"fluff": {
+				"entries": [
+					"Essa magia foi inspirada em Valar, personagem do jogador Vinicius que alcançou o nível 20."
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/azza-rova/Public/refs/heads/main/Characters/Valar.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Zee's Shadow Manipulation",
+			"source": "NDD",
+			"level": 3,
+			"school": "E",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 10,
+						"upTo": true
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"Channel darkness around and into yourself to enhance your movement and strikes and gain the following benefits.",
+				{
+					"type": "list",
+					"items": [
+						"At the end of each of your turns, you can automatically take the {@action Hide|PHB} action if you are lightly or heavily obscured.",
+						"Your weapon attacks deal an extra {@damage 1d6} force damage on a hit, or {@damage 1d8} if you are lightly or heavily obscured.",
+						"Your movement speed increases by 10 feet. While walking in heavily obscured areas, your movement appears automatic, as if you were displaced from point to point. Your steps make no sound, and creatures have disadvantage on opportunity attacks against you."
+					]
+				}
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 4th level or higher, the extra damage increases by {@damage 1d6} (or {@damage 1d8} if you are lightly or heavily obscured) and your movement speed increases by an additional 10 feet for every three slot levels above 3rd."
+					]
+				}
+			],
+			"damageInflict": [
+				"force"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Twilight",
+							"shortName": "Twilight",
+							"source": "TCE"
+						}
+					}
+				]
+			},
+			"fluff": {
+				"entries": [
+					"Essa magia foi inspirada em Yainá, personagem do jogador Bryan que alcançou o nível 20."
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/azza-rova/Public/refs/heads/main/Characters/Yaina.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Dominic's Twilight Herald",
+			"source": "NDD",
+			"level": 9,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"m": {
+					"text": "A moon-touched sword worth at least 500 gp, which the spell consumes",
+					"cost": 50000,
+					"consume": true
+				}
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 8
+					}
+				}
+			],
+			"entries": [
+				"Offer up prayers while holding a moon-touched weapon up high, then touch another weapon with it.",
+				"The moon-touched weapon crumbles to moondust that covers the target weapon, empowering it with your faith.",
+				"Whenever the weapon hits a creature, it deals an extra {@damage 2d10} radiant damage.",
+				"A creature that wields the target weapon becomes your herald for the duration, receiving the following benefits.",
+				{
+					"type": "list",
+					"items": [
+						"Whenever it gains temporary hit points, those hit points are increased by {@dice 3d10}.",
+						"It gains {@sense truesight} out to a range of 60 feet. If it already has truesight, its range increases by 60 feet.",
+						"It gains a flying speed of 60 feet. If it already has a flying speed, that speed increases by 60 feet.",
+						"It is immune to being {@condition frightened|PHB} or surprised while it is conscious.",
+						"It has advantage on initiative rolls."
+					]
+				}
+			],
+			"damageInflict": [
+				"radiant"
+			],
+			"conditionImmune": [
+				"frightened"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					}
+				]
+			},
+			"fluff": {
+				"entries": [
+					"Essa magia foi inspirada em Doran, personagem do jogador Italo que alcançou o nível 20."
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/azza-rova/Public/refs/heads/main/Characters/Doran.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Domain Expansion",
+			"source": "NDD",
+			"level": 5,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "radius",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1,
+						"upTo": true
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"When you cast this spell, you must utter the words \"Domain Expansion\" imperatively while making a ritualistic hand gesture.",
+				"In the first second, the space around you becomes permeated and corrupted by your magic.",
+				"In the second second, a sphere forms at the spell's maximum range.",
+				"In the third second, your dominion is established.",
+				"From the outside, it looks like an opaque black sphere, but you determine how it looks on the inside. It doesn't move with you.",
+				"Despite being opaque, the sphere provides no cover. Creatures, objects, and effects can freely cross the boundary and enter the domain.",
+				"When the domain is created, you can choose any number of creatures to be treated as friendly by it. Everyone else is considered hostile.",
+				"The space inside it is difficult terrain for hostile creatures. Whenever they try to leave the space by movement, teleportation, planar travel, or any other means, they must succeed on a Charisma skill check against your spell save DC or end up at the edge, unable to cross.",
+				"A creature has advantage on that check if it tries to leave using a spell of a higher level than the slot used to cast this spell.",
+				"After failing the check, all of the creature's other attempts to leave automatically fail until the start of its next turn.",
+				"Inside your domain, you gain a +2 bonus to all d20 rolls and to your AC.",
+				"Additionally, you must choose one of the following effects based on your alignment.",
+				{
+					"type": "list",
+					"items": [
+						"{@b If you are Lawful,} hostile creatures cannot use reactions and your attack rolls automatically hit.",
+						"{@b If you are Neutral,} hostile creatures cannot benefit from advantage on their saving throws and you have advantage on saving throws.",
+						"{@b If you are Chaotic,} hostile creatures cannot take the {@action Dash|PHB} or {@action Disengage|PHB} actions, and your attack rolls score a critical hit on a roll of 18, 19, or 20 on the d20."
+					]
+				},
+				"If two domain expansions occupy the same space, the one cast using a lower-level spell slot is suppressed. In the event of a tie, both are canceled."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 6th level or higher, the radius increases by 10 feet for each slot level above 5th."
+					]
+				}
+			],
+			"abilityCheck": [
+				"charisma"
+			],
+			"areaTags": [
+				"S"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				]
+			},
+			"fluff": {
+				"entries": [
+					"Essa magia foi inspirada em Mordekaiser, personagem do jogador Murdoc que alcançou o nível 20."
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/azza-rova/Public/refs/heads/main/Characters/Mordekaiser.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Wind Rush",
+			"source": "NDD",
+			"level": 3,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1,
+						"upTo": true
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"A burst of compressed wind erupts from beneath your feet, launching you into the sky and imbuing your blows with kinetic force.",
+				"When you cast this spell, you are propelled 30 feet upward. This movement does not provoke opportunity attacks.",
+				"When launched by this spell, you do not fall immediately. Instead, you remain suspended until the start of your next turn, at which point you fall normally without taking fall damage. While falling, you may spend your own movement to move sideways.",
+				"If you hit a creature with a melee attack during this fall, the attack deals an additional {@damage 1d6} bludgeoning damage for every 10 feet you fell. The maximum number of d6s equals the level of the spell slot used to cast this spell.",
+				"If you hit, the target must succeed on a Strength saving throw or be knocked {@condition prone|PHB}.",
+				"Once per turn, when you hit a creature with a melee attack, you immediately propel yourself 30 feet upward again. This movement doesn't provoke opportunity attacks. If you have more than one attack as part of the same action, you can choose to apply this benefit after any of those attacks.",
+				"This spell ends early whenever it isn't your turn and you aren't airborne, or whenever you are airborne for any reason other than this spell, such as flying, hovering, being under the effect of {@spell Feather Fall|PHB}, or other spells and effects."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 4th level or higher, the distance you are propelled upward increases by 10 feet for each slot level above 3rd."
+					]
+				}
+			],
+			"damageInflict": [
+				"bludgeoning"
+			],
+			"conditionInflict": [
+				"prone"
+			],
+			"savingThrow": [
+				"strength"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Nature",
+							"shortName": "Nature",
+							"source": "PHB"
+						}
+					}
+				]
+			},
+			"fluff": {
+				"entries": [
+					"Essa magia foi inspirada em Teaks, personagem do jogador Dann que alcançou o nível 20."
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/azza-rova/Public/refs/heads/main/Characters/Teaks.png"
 						}
 					}
 				]
