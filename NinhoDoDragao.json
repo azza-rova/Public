@@ -6,7 +6,7 @@
 				"json": "NDD",
 				"abbreviation": "NDD",
 				"full": "Ninho do Dragão",
-				"version": "11.0",
+				"version": "12.0",
 				"authors": [
 					"Staff do Ninho do Dragão"
 				],
@@ -23,7 +23,7 @@
 			]
 		},
 		"dateAdded": 1754720728,
-		"dateLastModified": 1795992093,
+		"dateLastModified": 1796342168,
 		"edition": "classic",
 		"optionalFeatureTypes": {
 			"NDD:UMP": "Undead Masterpiece Parts"
@@ -317,7 +317,7 @@
 				"type": "line",
 				"distance": {
 					"type": "feet",
-					"amount": 90
+					"amount": 120
 				}
 			},
 			"components": {
@@ -330,17 +330,17 @@
 				}
 			],
 			"entries": [
-				"Com um olhar eletricamente carregado, seus olhos liberam uma sobrecarga de raios serpentinos, que dançam pelo ar e são capazes de realizar curvas imprevisíveis até atingirem seus alvos com uma descarga fulminante. ",
-				"O raio, formado de uma linha de 90 feet de distância e 5 feet de largura, é capaz de realizar  curvas (5ft) até terminar o seu trajeto em 90 feet de seu ponto de origem. ",
-				"Cada criatura atingida pela linha deverá fazer um teste de resistência de Destreza. Uma criatura sofre {@dice 4d8} de dano elétrico se falhar na resistência, ou metade desse dano se obtiver sucesso.",
-				"Uma criatura só poderá sofrer dano dessa magia uma única vez."
+				"With an electrically charged gaze, your eyes unleash a surge of serpentine lightning bolts that dance through the air and are capable of unpredictable curves before striking their targets with a devastating discharge.",
+				"The lightning bolt, formed as a line 120 feet long and 5 feet wide, is capable of making curves (5 feet) until its trajectory ends 120 feet from its point of origin.",
+				"Each creature struck by the line must make a Dexterity saving throw. A creature takes {@damage 4d8} lightning damage on a failed save, or half as much damage on a successful one.",
+				"A creature can take damage from this spell only once per casting."
 			],
 			"entriesHigherLevel": [
 				{
 					"type": "entries",
 					"name": "At Higher Levels",
 					"entries": [
-						"O dano aumenta em {@dice 1d8} e o alcance do raio aumenta em 10ft  para cada nível acima do 3º."
+						"The damage increases by {@damage 1d8} and the range increases by 15 feet for each spell slot level above 3rd. If you cast the spell using a spell slot of 7th level or higher, the line becomes 10 feet wide."
 					]
 				}
 			],
@@ -571,7 +571,7 @@
 			"components": {
 				"v": true,
 				"s": true,
-				"m": "uma pena"
+				"m": "a feather"
 			},
 			"duration": [
 				{
@@ -585,10 +585,10 @@
 				}
 			],
 			"entries": [
-				"Você invoca uma aura com dezenas de livros e runas mágicas que voam ao seu redor para auxiliar aliados e combater seus inimigos.",
-				"Até a magia terminar, você pode usar uma ação bônus em cada um dos seus turnos para comandar os livros e runas mágicas para atacar uma criatura em qualquer ponto dentro da aura. ",
-				"Faça um ataque mágico à distância. Ao acertar, o alvo sofre {@dice 5d8} de dano ácido, frio, fogo, elétrico ou trovejante  (escolha o tipo de dano ao conjurar a magia).",
-				"Adicionalmente, enquanto estiver na área, cada criatura não hostil na área, (incluindo você) causa {@dice 1d6} de dano extra do mesmo tipo escolhido na conjuração da magia quando acerta com um ataque."
+				"You summon an aura of dozens of magical books and runes that fly around you to aid allies and combat your enemies. Choose one of the following damage types: acid, cold, fire, lightning, or thunder.",
+				"Nonhostile creatures within the area (including yourself) deal an extra {@damage 1d6} damage of the chosen type when they hit another creature with an attack roll.",
+				"Until the spell ends, you can use a bonus action on each of your turns to command the magical books and runes to attack a creature anywhere within twice the spell's range.",
+				"Make a ranged spell attack against it. On a hit, it takes {@damage 5d8} damage of the chosen type."
 			],
 			"classes": {
 				"fromClassList": [
@@ -598,6 +598,10 @@
 					},
 					{
 						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
 						"source": "PHB"
 					}
 				],
@@ -649,7 +653,16 @@
 						}
 					}
 				]
-			}
+			},
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 7th level or higher, its spell attack damage increases by {@damage 1d8} and the spell's range increases by 5 feet for each slot level above 6th. If you use a spell slot of 8th level or higher, the bonus damage increases to {@damage 2d6}."
+					]
+				}
+			]
 		},
 		{
 			"name": "Augment Undead",
@@ -1690,7 +1703,7 @@
 			}
 		},
 		{
-			"name": "Elandur's Spacetime Bending",
+			"name": "Elandur's Chronogeometry",
 			"source": "NDD",
 			"level": 4,
 			"school": "C",
@@ -1723,10 +1736,19 @@
 			],
 			"entries": [
 				"When you cast this spell, choose two points that you can see within the range of the spell.",
-				"You create a rift in spacetime, with the chosen points as its edges, each like a magical wall 10ft high and 10 ft wide, facing any direction. The rift connects the two edges as if they were side by side.",
-				"Anything (objects, creatures, effects, etc.) that passes through one edge immediately exits on the opposite side of the other edge (and vice-versa), preserving its speed, strength, range, etc.",
-				"For the duration of the spell you gain a new action and a new reaction:",
-				"{@b Replace Edge (action).} You can reposition one of the edges of the rift to a new point (both the old and new edge need to be within the spell range when you take this action).",
+				"You create a rift in spacetime, with the chosen points as its edges, each represented by a thin wall up to 10 feet high and up to 10 feet wide, facing any direction. The rift connects the two edges as if they were side by side.",
+				"Anything (objects, creatures, effects, areas, sounds, etc.) that passes through one edge immediately exits on the opposite side of the other edge (and vice versa), preserving its nature, form, speed, strength, range, and other properties.",
+				{
+					"type": "inset",
+					"entries": [
+						"The edges of the rift are not portals or passageways. They represent two points in space that were separated and are now temporarily side by side.",
+						"An edge that closes, rotates, or moves while a creature or object is halfway through it causes no harm. The creature or object lands on the side that contains most of it, or the creature chooses a side if it is perfectly divided between them.",
+						"An effect placed in space that passes through the rift also stretches to its other side. The rift is neither a creature nor an object, despite its edges being represented by square walls."
+					]
+				},
+				"For the duration of the spell, you gain a new action and a new reaction:",
+				"{@b Replace Edge (action).} Choose one of the rift's edges. You can reposition it to a point you can see within range. Both the new edge and the edge that stays in place must be within the spell's range.",
+				"After you do so, you may use Replace Edge again as a bonus action to target the edge that wasn't moved, until the end of your next turn.",
 				"{@b Twist Edge (reaction).} You can rotate one of the edges of the rift to face a new direction."
 			],
 			"entriesHigherLevel": [
@@ -1734,7 +1756,7 @@
 					"type": "entries",
 					"name": "At Higher Levels",
 					"entries": [
-						"When you cast this spell using a spell slot of 5th level or higher, the range increases by 10 for each slot level above 4th."
+						"When you cast this spell using a spell slot of 5th level or higher, the range increases by 10 feet for each slot level above 4th. If you cast it using a spell slot of 6th level or higher, the maximum size of each edge increases to 15 feet. If you cast it using a spell slot of 8th level or higher, that maximum increases to 20 feet."
 					]
 				}
 			],
@@ -1779,7 +1801,7 @@
 			}
 		},
 		{
-			"name": "Elevar Cosmus",
+			"name": "Elevate Cosmos",
 			"source": "NDD",
 			"level": 3,
 			"school": "E",
@@ -1811,13 +1833,13 @@
 				}
 			],
 			"entries": [
-				"Seguindo a tradição dos cavaleiros consagrados pelo poder divino dos deuses, você consegue elevar sua capacidade em combate, canalizando e aumentando seu cosmo conforme a batalha progride.",
-				"Enquanto estiver sobre o efeito dessa magia, seus ataques com arma causam {@dice 1d6} de dano extra (do tipo da arma) e seu deslocamento aumenta em 5ft. A cada turno em que você mantiver a concentração dessa magia, seu poder se intensifica e os bônus mudam.",
-				"Na segunda rodada, o bônus de dano aumenta para {@dice 1d8} e o bônus de movimento aumenta para 10 ft.",
-				"Na terceira rodada, o bônus de dano aumenta para {@dice 1d10}.",
-				"Na quarta rodada, o bônus de movimento aumenta para 15 ft.",
-				"A partir da quinta rodada, o bônus de dano ganha um modificador de +1 cumulativo toda rodada ({@dice 1d10 + 1}, depois {@dice 1d10 + 2}, {@dice 1d10 + 3} ... até {@dice 1d10 + 6}).",
-				"Você pode decidir encerrar a magia a qualquer momento, se o fizer, seu próximo ataque no mesmo turno causa xd8 dano adicional, onde x é o número de rodadas que a magia ficou ativa, até um limite de {@dice 3d8}."
+				"Following the tradition of Saints consecrated by the divine power of the gods, you can enhance your combat abilities by channeling and increasing your Cosmos as the battle progresses.",
+				"While under the effect of this spell, your weapon attacks deal an extra {@damage 1d6} damage of the weapon's damage type, and your movement increases by 5 feet. Each turn you maintain concentration on this spell, your power intensifies and the bonuses change.",
+				"On the second round, the damage die increases by one tier (for example, from {@damage 1d6} to {@damage 1d8}), and the movement bonus increases by 5 feet.",
+				"On the third round, the bonus damage die increases by one tier again (for example, from {@damage 1d8} to {@damage 1d10}).",
+				"On the fourth round, the movement bonus increases by another 5 feet.",
+				"From the fifth round onward or after the bonus damage die becomes a {@damage 1d12}, your attacks gain a fixed, cumulative +1 bonus each round.",
+				"You can choose to end the spell at any time. If you do, your next attack in the same turn deals {@i x}d8 additional damage, where {@i x} is the number of rounds the spell was active, up to the level of the spell slot used to cast this spell."
 			],
 			"classes": {
 				"fromClassList": [
@@ -1844,7 +1866,16 @@
 						}
 					}
 				]
-			}
+			},
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If you cast this spell using a 4th-level spell slot, the bonus damage die starts at {@damage 1d8} instead of {@damage 1d6}. If you cast it using a 5th-level spell slot, the die starts at {@damage 1d10} instead of {@damage 1d8}, and the movement bonus starts at 10 feet instead of 5 feet."
+					]
+				}
+			]
 		},
 		{
 			"name": "Enchanted Mirrors",
@@ -3613,7 +3644,7 @@
 			}
 		},
 		{
-			"name": "Tartalis's Zero Absolute",
+			"name": "Naillo's Winter",
 			"source": "NDD",
 			"level": 8,
 			"school": "T",
